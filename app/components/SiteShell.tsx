@@ -1,3 +1,4 @@
+import appIcon from "@/public/app-icon.png";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -12,7 +13,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <Link className="brand" href="/" aria-label="Launch the Ship home">
           <Image
             className="brand-icon"
-            src="/app-icon.png"
+            src={appIcon}
             alt=""
             width={52}
             height={52}

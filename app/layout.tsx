@@ -12,6 +12,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const metadata: Metadata = {
   title: {
     default: "Launch the Ship — Support & Privacy",
@@ -20,9 +22,9 @@ export const metadata: Metadata = {
   description:
     "Official support resources and privacy information for Launch the Ship.",
   icons: {
-    icon: "/app-icon.png",
-    shortcut: "/app-icon.png",
-    apple: "/app-icon.png",
+    icon: `${assetBasePath}/app-icon.png`,
+    shortcut: `${assetBasePath}/app-icon.png`,
+    apple: `${assetBasePath}/app-icon.png`,
   },
 };
 
